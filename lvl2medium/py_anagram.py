@@ -1,6 +1,6 @@
 def sort_str(word_s: str) -> str:
     word: list = list(word_s)
-    i = 0;
+    i = 0
     length = len(word)
     while i < length:
         j = 0

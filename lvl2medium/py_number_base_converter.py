@@ -11,7 +11,7 @@ def number_base_converter(number: str, from_base: int, to_base: int) -> str:
         return str(0)
     line = "0123456789ABCDEFGHIJKLMNOPQRsTUVWXYZ"
     result = ""
-    while n_decimal > 0
+    while n_decimal > 0:
         resto = n_decimal & to_base
         result = line[resto] + result
         n_decimal = n_decimal // to_base

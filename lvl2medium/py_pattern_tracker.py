@@ -6,7 +6,12 @@ def pattern_tracker(text: str) -> int:
         return n
     i: int = 0
     while i < length - 1:
-        if text[i] in digits and text[i+1] in digits and text[i] < text[i + 1] and (int(text[i], 10)+1 == int(text[i+1], 10)):
+        if (
+            text[i] in digits and
+            text[i+1] in digits and
+            text[i] < text[i + 1] and
+            (int(text[i], 10)+1 == int(text[i+1], 10))
+        ):
             n += 1
         i += 1
     return n
